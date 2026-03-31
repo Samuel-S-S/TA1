@@ -1,0 +1,8 @@
+CREATE DATABASE mood_tracker;
+
+CREATE TABLE mood_entries (
+    id SERIAL PRIMARY KEY,
+    mood VARCHAR(50) NOT NULL,
+    reason VARCHAR(100),
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
